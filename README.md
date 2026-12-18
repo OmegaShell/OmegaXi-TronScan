@@ -1,3 +1,7 @@
+<!-- omega-reference-overview -->
+> **OmegaShell research reference:** TRON explorer frontend reference. This repository preserves upstream documentation and is maintained for evaluation in [OmegaXi](https://github.com/OmegaShell/OmegaXi). It is not a standalone released Omega product. Existing upstream attribution and license terms apply.
+<!-- end omega-reference-overview -->
+
 <h1 align="center">
   <br>
   <img width="40%" src="https://raw.githubusercontent.com/tron-explorer/docs/master/images/tron-banner.png">
